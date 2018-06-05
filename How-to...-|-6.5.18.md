@@ -18,7 +18,7 @@
   - **WEEKDAY_MONTHLY**: Transaction that occurs on the weekday of a month. For example, pay occurs on the first monday of every month.
 
 
-- `Params` - Values that indicate schedule of recurring transaction
+- `Params` - Values indicating schedule of recurring transaction.
 ## How to fill in Params
 1. First, type in square brackets `[]`.
 2. Then, type double quotes inside of square brackets `[""]`. (if number value, don't use quotes `[]`
