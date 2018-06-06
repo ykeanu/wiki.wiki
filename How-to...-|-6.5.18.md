@@ -51,17 +51,17 @@
 ```
 ***
 - _Interval_: **SEMI_MONTHLY**
-- _Options_: `1`, `2`, `3`, etc.
+- _Options_: `1`, `2`, `3`, etc. `-1` represents last day of month.
 - Params should contain two numbers for days in a month. No quotes.
 ```js
 [
-  1,
-  15
+  15,
+  -1
 ]
 ```
 ***
 - _Interval_: **MONTHLY**
-- _Options_: `1`, `2`, `3`, etc.
+- _Options_: `1`, `2`, `3`, etc. `-1` represents last day of month.
 - Params should contain one number for a day in a month. No quotes.
 ```js
 [
